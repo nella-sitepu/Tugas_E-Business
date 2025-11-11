@@ -1,0 +1,60 @@
+{
+	"info": {
+		"_postman_id": "a26c19eb-5801-4a56-bdac-2db846087fd6",
+		"name": "tugas-6",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49789957",
+		"_collection_link": "https://agnesrointan-4019399.postman.co/workspace/Agnes's-Workspace~8a8e4ff5-ed60-4a5e-8586-dde9b8c238f9/collection/49789957-a26c19eb-5801-4a56-bdac-2db846087fd6?action=share&source=collection_link&creator=49789957"
+	},
+	"item": [
+		{
+			"name": "New Request",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Roti Tawar\",\r\n  \"price\": 15000,\r\n  \"stock\": 25\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/products",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"products"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/api/products",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"products"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
